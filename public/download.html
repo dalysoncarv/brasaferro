@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download — Brasaferro</title>
+<meta name="description" content="Baixe o Brasaferro de graça para Windows: versão atual, requisitos, instalação, verificação do arquivo e histórico de versões.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self' https://*.workers.dev; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="assets/img/brand/favicon-32.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="download">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header id="site-header"></header>
+<main id="conteudo">
+  <div class="page-head wrap">
+    <div class="rule" aria-hidden="true">✦</div>
+    <h1>Download gratuito</h1>
+    <p>Um arquivo .zip para Windows. Sem instalador, sem conta e sem cobrança.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="card download-card"><div class="in">
+      <h2 id="version-title">Brasaferro</h2>
+      <ul class="facts" id="facts"></ul>
+      <p><a class="btn primary big" data-download><span>Baixar Brasaferro</span></a></p>
+      <p class="small muted" id="download-note"></p>
+    </div></div>
+  </div>
+
+  <section class="block">
+    <div class="wrap split">
+      <div>
+        <h2>Como instalar</h2>
+        <ol class="steps">
+          <li><div>Baixe o arquivo <code id="file-name">Brasaferro-win64.zip</code> pelo botão acima.</div></li>
+          <li><div>Clique com o botão direito no arquivo e escolha <b>Extrair tudo</b>. Não rode o jogo de dentro do .zip.</div></li>
+          <li><div>Abra a pasta extraída e execute <code>Brasaferro.exe</code>. Mantenha a pasta inteira: o programa precisa dos arquivos ao lado dele.</div></li>
+          <li><div>Para remover, apague a pasta. O progresso fica em <code>%USERPROFILE%\AppData\LocalLow\Brasaferro</code>.</div></li>
+        </ol>
+      </div>
+      <div class="notice">
+        <h3>Aviso do Windows</h3>
+        <p>O executável ainda não tem assinatura digital paga, então o Windows pode mostrar <b>“O Windows protegeu o computador”</b>. Se o arquivo veio da página oficial de Releases e o código de verificação confere, clique em <b>Mais informações → Executar assim mesmo</b>.</p>
+        <p>Se o antivírus acusar o arquivo, não o ignore: confira o código SHA-256 abaixo e avise pelo GitHub.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="wrap">
+      <div class="title"><h2>Conferir o arquivo</h2><p>O SHA-256 é a impressão digital do pacote. Se o seu for diferente, o arquivo foi alterado ou baixou incompleto: apague e baixe de novo.</p></div>
+      <div class="prose">
+        <p>No PowerShell, na pasta onde o arquivo foi salvo:</p>
+        <pre><code id="hash-command">Get-FileHash .\Brasaferro-win64.zip -Algorithm SHA256</code></pre>
+        <p>Resultado esperado: <code id="hash">publicado junto com a primeira Release</code></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="title"><h2>Requisitos do computador</h2></div>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col"></th><th scope="col">Mínimo</th><th scope="col">Recomendado</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Sistema</th><td>Windows 10 versão 21H1 (build 19043) ou mais novo, 64 bits</td><td>Windows 11</td></tr>
+            <tr><th scope="row">Processador</th><td>x64 com SSE2</td><td>2 núcleos ou mais</td></tr>
+            <tr><th scope="row">Memória</th><td>4 GB de RAM</td><td>8 GB de RAM</td></tr>
+            <tr><th scope="row">Vídeo</th><td>Compatível com DirectX 10, 11, 12 ou Vulkan, com driver do fabricante</td><td>Gráficos integrados recentes já bastam</td></tr>
+            <tr><th scope="row">Disco</th><td>200 MB livres</td><td>200 MB livres</td></tr>
+            <tr><th scope="row">Tela</th><td>1280 × 720</td><td>1920 × 1080</td></tr>
+            <tr><th scope="row">Internet</th><td colspan="2">Só para baixar. O jogo funciona offline.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small muted">Sistema, processador e vídeo são os exigidos pelo motor (Unity 6.7). O jogo foi testado só em Windows 11 a 1920 × 1080, com escala de 100%; nos nossos testes usou cerca de 0,5 GB de memória.</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="historico">
+    <div class="wrap">
+      <div class="title"><h2>Histórico de versões</h2></div>
+      <div class="prose history" id="history"></div>
+    </div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/js/config.js" defer></script>
+<script src="assets/data/releases.js" defer></script>
+<script src="assets/data/build-info.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/download.js" defer></script>
+</body>
+</html>

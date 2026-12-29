@@ -1,0 +1,22 @@
+name: Testes do servidor
+
+on:
+  push:
+    paths: ["backend/**", ".github/workflows/testes.yml"]
+  pull_request:
+    paths: ["backend/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node --test test/node.test.mjs      # não precisa instalar nada: usa o SQLite do próprio Node
+        working-directory: backend

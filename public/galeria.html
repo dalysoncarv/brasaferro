@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galeria e vídeos — Brasaferro</title>
+<meta name="description" content="Capturas e vídeos gravados dentro do Brasaferro: jogo, mapas, chefes, classes, equipamentos, talentos e interface.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self' https://*.workers.dev; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="assets/img/brand/favicon-32.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="galeria">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header id="site-header"></header>
+<main id="conteudo">
+  <div class="page-head wrap">
+    <div class="rule" aria-hidden="true">✦</div>
+    <h1>Galeria</h1>
+    <p>Tudo aqui foi capturado dentro do próprio jogo, sem arte de mentira. Alguns avisos foram apagados para não entregar segredos.</p>
+  </div>
+
+  <section class="wrap">
+    <div class="filters" id="filters" role="group" aria-label="Filtrar as imagens"></div>
+    <p class="center muted small" id="count" aria-live="polite"></p>
+    <div class="shots" id="shots"></div>
+  </section>
+
+  <section class="block alt" id="videos">
+    <div class="wrap">
+      <div class="title"><h2>Vídeos</h2><p>Gravados pelo jogo, sem montagem de outras fontes.</p></div>
+      <div class="grid wide" id="clips"></div>
+    </div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/js/config.js" defer></script>
+<script src="assets/data/releases.js" defer></script>
+<script src="assets/data/build-info.js" defer></script>
+<script src="assets/data/gallery-data.js" defer></script>
+<script src="assets/data/video-data.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/gallery.js" defer></script>
+</body>
+</html>

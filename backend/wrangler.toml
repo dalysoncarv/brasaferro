@@ -1,0 +1,35 @@
+# Servidor opcional do site na Cloudflare (Workers + D1). O passo a passo está em docs/INFRAESTRUTURA.md.
+# Nenhum segredo fica neste arquivo: SECRET e SETUP_TOKEN são cadastrados no painel da Cloudflare.
+name = "brasaferro"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "../public/"                 # o mesmo site estático do GitHub Pages
+binding = "ASSETS"
+run_worker_first = ["/api/*", "/admin", "/admin/*"]
+not_found_handling = "none"              # o que não existe passa pelo Worker (404 e registro de varredura)
+
+[[d1_databases]]
+binding = "DB"
+database_name = "brasaferro"
+database_id = "00000000-0000-0000-0000-000000000000"   # troque pelo ID do banco que você criar
+migrations_dir = "migrations"
+
+# Backups cifrados diários (opcional): crie um bucket R2 e tire o "#" das três linhas.
+# [[r2_buckets]]
+# binding = "BACKUPS"
+# bucket_name = "brasaferro-backups"
+
+[triggers]
+crons = ["17 3 * * *"]                   # rotina diária: totais, apagamento no prazo e backup
+
+[vars]
+SITE_ORIGIN = "https://dalysoncarv.github.io"                         # ex.: https://seu-usuario.github.io (quem pode mandar contagens)
+GITHUB_REPO = "dalysoncarv/brasaferro"                         # ex.: seu-usuario/brasaferro (de onde os downloads podem vir)
+# No plano gratuito (10 ms de CPU por pedido) o login pode falhar com o erro 1102.
+# Se acontecer, use "10000" ANTES de criar a primeira conta. A "pimenta" do servidor continua protegendo a senha.
+PBKDF2_ITERATIONS = "100000"
+
+[observability]
+enabled = true

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacidade — Brasaferro</title>
+<meta name="description" content="O que o site e o jogo Brasaferro fazem com dados: quase nada, explicado em linguagem simples (LGPD).">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self' https://*.workers.dev; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="assets/img/brand/favicon-32.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="privacidade">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header id="site-header"></header>
+<main id="conteudo">
+  <div class="page-head wrap">
+    <div class="rule" aria-hidden="true">✦</div>
+    <h1>Política de privacidade</h1>
+    <p>Em poucas palavras: não pedimos cadastro, não usamos cookies no site público e não vendemos nada a ninguém. Vigente desde 29/12/2026 (Lei nº 13.709/2018, LGPD).</p>
+  </div>
+  <div class="wrap prose">
+    <h2>Quem responde</h2>
+    <p>O Brasaferro é um projeto independente e gratuito. Para qualquer assunto sobre dados: <span id="contact">abra um pedido na aba “Issues” do repositório do projeto no GitHub</span>. Não publique dados pessoais em um pedido público; descreva o assunto e combinamos um canal reservado.</p>
+
+    <h2>O jogo</h2>
+    <p>O jogo funciona sem internet. Ele não cria conta, não envia estatísticas e, nos nossos testes, não abriu nenhuma conexão de rede. O progresso fica em um arquivo no seu computador (<code>%USERPROFILE%\AppData\LocalLow\Brasaferro</code>), junto com o registro de erros do motor. Apagando a pasta, apaga tudo.</p>
+
+    <h2>O site</h2>
+    <ul>
+      <li>Não há formulários, comentários, publicidade, redes de anúncios, cookies nem programas de terceiros. Fontes e imagens são servidas pelo próprio site.</li>
+      <li>O site pode ser hospedado no GitHub Pages ou na Cloudflare. Como qualquer servidor, o provedor recebe o seu endereço IP para entregar as páginas e proteger o serviço; veja a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">política do GitHub</a> e a <a href="https://www.cloudflare.com/pt-br/privacypolicy/" rel="noopener">da Cloudflare</a>.</li>
+      <li>O download é feito pelas Releases do GitHub, que conta quantas vezes cada arquivo foi baixado.</li>
+    </ul>
+
+    <h2 id="contagem">Contagem de visitas</h2>
+    <p id="counting-state">Se o servidor de estatísticas do projeto estiver ligado, ele registra:</p>
+    <ul>
+      <li>qual página foi aberta e se o botão de download foi clicado, com data e hora;</li>
+      <li>o nome do site de origem (por exemplo, um buscador), sem o endereço completo;</li>
+      <li>um código que serve só para contar visitantes do dia: ele é calculado a partir da data, do IP e do navegador com uma chave secreta do servidor. Quem não tem a chave não consegue voltar ao IP, e o código de um dia não combina com o do outro.</li>
+    </ul>
+    <p>O IP completo não é guardado. Se o seu navegador enviar “Não rastrear” ou o Controle Global de Privacidade, a contagem não é feita.</p>
+
+    <h2>Área do administrador e segurança</h2>
+    <p>A área restrita, usada só por quem mantém o projeto, guarda registros de tentativas de acesso e de ações, com o IP reduzido (os últimos números são apagados) e um código do endereço, para barrar ataques. Ela usa um cookie de sessão estritamente necessário.</p>
+
+    <h2>Por quanto tempo</h2>
+    <table>
+      <thead><tr><th scope="col">Dado</th><th scope="col">Guardado por</th></tr></thead>
+      <tbody>
+        <tr><td>Eventos de visita detalhados</td><td>30 dias; depois restam só os totais por dia</td></tr>
+        <tr><td>Totais por dia (sem identificador)</td><td>enquanto o projeto existir</td></tr>
+        <tr><td>Registros de segurança</td><td>90 dias</td></tr>
+        <tr><td>Registro de ações do administrador</td><td>1 ano</td></tr>
+        <tr><td>Contadores de limite de pedidos (código do endereço)</td><td>cerca de 1 dia</td></tr>
+        <tr><td>Registro de erros do servidor (sem dados de visitantes)</td><td>30 dias</td></tr>
+        <tr><td>Sessões de administrador</td><td>até sair, 30 minutos parada ou 8 horas no máximo</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Base legal e seus direitos</h2>
+    <p>A contagem e a proteção do serviço se apoiam no legítimo interesse (art. 7º, IX), com o mínimo de dados. Você pode pedir confirmação, acesso, correção, anonimização ou eliminação e informações sobre o tratamento (art. 18). Como não identificamos visitantes, em geral não é possível ligar um registro a uma pessoa. Também é possível reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+
+    <h2>Crianças</h2>
+    <p>O site e o jogo não são direcionados a coletar dados de ninguém, inclusive crianças e adolescentes.</p>
+
+    <h2>Mudanças</h2>
+    <p>Alterações são publicadas nesta página, com a nova data, e ficam no histórico do repositório.</p>
+  </div>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/js/config.js" defer></script>
+<script src="assets/data/releases.js" defer></script>
+<script src="assets/data/build-info.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/privacy.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talentos e progressão — Brasaferro</title>
+<meta name="description" content="As árvores de talentos do Brasaferro: centenas de nós, especializações, o Legado da conta e talentos escondidos.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self' https://*.workers.dev; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="assets/img/brand/favicon-32.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="talentos">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header id="site-header"></header>
+<main id="conteudo">
+  <div class="page-head wrap">
+    <div class="rule" aria-hidden="true">✦</div>
+    <h1>Talentos e progressão</h1>
+    <p id="intro"></p>
+  </div>
+
+  <section class="wrap">
+    <div class="filters" id="trees" role="group" aria-label="Escolher a árvore"></div>
+    <p class="center muted small" id="tree-facts"></p>
+    <div class="tree-box" id="tree" tabindex="0" aria-label="Árvore de talentos: arraste ou use as setas para mover"></div>
+    <div class="notice tree-info" id="info" aria-live="polite"></div>
+    <p class="small muted">Este é o desenho real das árvores do jogo. Os nós em roxo escondem o que fazem: descubra jogando.</p>
+  </section>
+
+  <section class="block alt">
+    <div class="wrap">
+      <div class="title"><h2>Como a progressão funciona</h2></div>
+      <div class="grid" id="steps"></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="title"><h2>Sussurros sobre o que está escondido</h2><p>Pistas tiradas do próprio jogo. Elas não dizem como cumprir.</p></div>
+      <div class="grid wide" id="hints"></div>
+      <div id="video" class="screen"></div>
+    </div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/js/config.js" defer></script>
+<script src="assets/data/releases.js" defer></script>
+<script src="assets/data/build-info.js" defer></script>
+<script src="assets/data/game-data.js" defer></script>
+<script src="assets/data/video-data.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/talents.js" defer></script>
+</body>
+</html>

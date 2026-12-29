@@ -1,0 +1,21 @@
+# dependências e estado local da Cloudflare
+node_modules/
+.wrangler/
+
+# segredos nunca entram no repositório
+.dev.vars
+.env
+.env.*
+*.pem
+*.key
+
+# backups e arquivos de trabalho
+*.bf
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# o jogo é distribuído só pelas Releases
+*.exe
+*.zip

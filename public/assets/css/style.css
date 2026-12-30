@@ -68,7 +68,7 @@ p { margin: 0 0 1em; }
 }
 .nav a:hover { color: var(--coin); border-color: var(--line-2); }
 .nav a[aria-current="page"] { color: var(--coin); border-color: var(--ember); }
-.nav-toggle { display: none; margin-left: auto; }
+.btn.nav-toggle { display: none; margin-left: auto; }   /* só no celular; o .btn viria depois e venceria */
 
 /* ---------- botões ---------- */
 .btn {
@@ -128,6 +128,9 @@ section.block.alt { background: linear-gradient(180deg, rgba(0, 0, 0, .28), rgba
 a.card { color: inherit; text-decoration: none; display: block; }
 a.card:hover, .card.lift:hover { transform: translateY(-4px); filter: brightness(1.14); }
 .card h3 { margin: 0; display: flex; gap: 10px; align-items: center; }
+.news-list { display: grid; gap: 18px; max-width: 760px; margin-inline: auto; }
+.news-list .in { overflow-wrap: anywhere; }
+.news-list .btn { justify-self: center; }
 .card p { margin: 0; font-size: .96rem; }
 .feature .icon { width: 2rem; height: 2rem; color: var(--ember-2); }
 
@@ -259,7 +262,7 @@ th { font-family: var(--serif); background: rgba(0, 0, 0, .35); }
 
 @media (max-width: 900px) {
   .split { grid-template-columns: minmax(0, 1fr); }
-  .nav-toggle { display: inline-flex; padding: 8px 12px; }
+  .btn.nav-toggle { display: inline-flex; padding: 8px 12px; }
   .nav { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; background: #150c10; border-bottom: 2px solid var(--line); padding: 8px 18px 16px; }
   .nav.open { display: flex; }
   .brand img.word { width: 128px; }

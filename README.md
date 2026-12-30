@@ -123,7 +123,7 @@ faz parte dele, e o executável é distribuído só pelas Releases.
 | Pasta | Conteúdo |
 |---|---|
 | [`public/`](public/) | o site (HTML, CSS e JavaScript, sem etapa de compilação) |
-| [`backend/`](backend/) | o servidor (Cloudflare Workers + D1): contagem anônima de visitas e painel restrito |
+| [`backend/`](backend/) | o servidor (Cloudflare Workers + D1): contagem anônima de visitas, notícias e painel restrito |
 | [`docs/`](docs/) | [infraestrutura](docs/INFRAESTRUTURA.md) (publicar, ligar o servidor, backups) e [segurança](docs/SEGURANCA.md) |
 | [`tools/`](tools/) | servidor local para Windows |
 

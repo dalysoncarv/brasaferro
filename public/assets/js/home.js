@@ -1,6 +1,6 @@
 "use strict";
 (() => {
-  const { h, icon, shots, video, inCategory, releases, repoUrl, date } = window.BF;
+  const { h, icon, shots, video, inCategory, releases, repoUrl, date, config } = window.BF;
   const game = window.BRASAFERRO;
   const $ = id => document.getElementById(id);
 
@@ -57,4 +57,28 @@
       h("p", {}, h("a", { href: "download.html#historico", text: "Histórico de versões" })));
   }
   if (repoUrl()) $("repo-line").append(h("a", { href: repoUrl(), rel: "noopener", text: "Código do site e documentação no GitHub" }));
+
+  // Notícias escritas no painel. Sem servidor, sem nada publicado ou com o servidor fora do ar, a seção nem aparece.
+  const server = /^https:\/\//.test(config.apiBase || "") ? config.apiBase.replace(/\/$/, "") : "";
+  if (server) fetch(server + "/api/news", { cache: "no-cache" })
+    .then(response => (response.ok ? response.json() : []))
+    .then(showNews)
+    .catch(() => {});
+
+  function showNews(list) {
+    if (!Array.isArray(list) || !list.length) return;
+    // published_at vem em segundos; a data mostrada é a de Brasília. O texto entra sempre como texto, nunca como HTML.
+    const day = at => new Date(at * 1000).toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" });
+    const cards = list.map((item, i) => h("article", { class: "card", hidden: i >= 3 }, h("div", { class: "in" },
+      h("p", { class: "small muted", text: day(item.published_at) }),
+      h("h3", { text: item.title }),
+      String(item.body).split("\n").filter(line => line.trim()).map(line => h("p", { text: line })))));
+    $("noticias-lista").append(...cards);
+    if (cards.length > 3) {
+      const more = h("button", { class: "btn", type: "button", text: "Ver notícias anteriores",
+        onclick: () => { cards.forEach(card => { card.hidden = false; }); more.remove(); } });
+      $("noticias-lista").append(more);
+    }
+    $("noticias").hidden = false;
+  }
 })();

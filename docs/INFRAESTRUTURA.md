@@ -106,6 +106,9 @@ Em `public/assets/js/config.js`, preencha `apiBase` com o endereço do Worker. A
 conexões com `*.workers.dev`; se usar domínio próprio, acrescente-o em `connect-src` nas páginas de `public/`
 e em `public/_headers`.
 
+Com isso o site passa a contar visitas e a mostrar, na página inicial, as notícias marcadas como **Publicada** no
+painel (as 20 mais recentes; sem nenhuma, a área não aparece). Mídia, versões e catálogo do painel não mudam o site.
+
 ### Custos e limites
 
 O plano gratuito da Cloudflare atende um projeto pequeno, com duas ressalvas: cada pedido tem 10 ms de

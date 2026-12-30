@@ -13,7 +13,7 @@ not_found_handling = "none"              # o que não existe passa pelo Worker (
 [[d1_databases]]
 binding = "DB"
 database_name = "brasaferro"
-database_id = "00000000-0000-0000-0000-000000000000"   # troque pelo ID do banco que você criar
+database_id = "35fd4959-0d7a-440a-aa44-90abf19c4012"   # identificador do banco na Cloudflare (não é segredo)
 migrations_dir = "migrations"
 
 # Backups cifrados diários (opcional): crie um bucket R2 e tire o "#" das três linhas.

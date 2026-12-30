@@ -7,7 +7,7 @@ Ela **não** vale para:
 
 | Conteúdo | Onde | Condição |
 |---|---|---|
-| Capturas de tela e vídeos do jogo | `public/assets/img/gallery/`, `public/assets/video/`, `public/assets/img/hero.jpg` | Mostram arte de terceiros usada dentro do jogo; cada autor mantém a sua licença. Vários proíbem revender ou redistribuir os arquivos de arte como pacote. |
+| Capturas de tela e vídeos do jogo | `public/assets/img/gallery/`, `public/assets/video/`, `public/assets/img/hero.jpg`, `docs/imagens/` | Mostram arte de terceiros usada dentro do jogo; cada autor mantém a sua licença. Vários proíbem revender ou redistribuir os arquivos de arte como pacote. |
 | Ícones de equipamento | `public/assets/img/icons/` | Do *Kyrise's 16x16 RPG Icon Pack*, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Alguns foram recoloridos, escurecidos ou parcialmente encobertos para o site. |
 | Nome, logotipo e emblema do Brasaferro | `public/assets/img/brand/` | Podem ser usados para falar do jogo; não use para se passar pelo projeto. |
 | O jogo (executável) | Releases | Gratuito para baixar e jogar. **Não pode ser vendido**, porque parte da arte só permite uso sem revenda. O código-fonte do jogo não está neste repositório. |

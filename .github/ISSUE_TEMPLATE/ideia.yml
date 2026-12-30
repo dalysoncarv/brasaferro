@@ -1,0 +1,15 @@
+name: "💡 Tenho uma ideia"
+description: Sugestão para o jogo ou para o site.
+title: "[Ideia] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a ideia?
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Por que ela deixaria o jogo melhor?

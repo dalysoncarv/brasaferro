@@ -1,0 +1,30 @@
+name: "🐞 Achei um problema"
+description: O jogo ou o site fez algo errado.
+title: "[Problema] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Obrigado por avisar! Não coloque senhas nem dados pessoais: esta página é pública."
+  - type: textarea
+    id: aconteceu
+    attributes:
+      label: O que aconteceu?
+      description: O que você viu e o que esperava ver.
+    validations:
+      required: true
+  - type: textarea
+    id: repetir
+    attributes:
+      label: Como fazer acontecer de novo?
+      placeholder: "1. Abri o jogo\n2. ..."
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do jogo
+      placeholder: "3.1.0"
+  - type: input
+    id: windows
+    attributes:
+      label: Versão do Windows
+      placeholder: "Windows 11"

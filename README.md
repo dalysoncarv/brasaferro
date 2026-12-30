@@ -57,10 +57,16 @@ São dez no total. Um deles ainda não tem nome.
 
 ## 🗺️ Um mundo em dois atos
 
-| | |
-|:---:|:---:|
-| ![Vila de Brasa](public/assets/img/gallery/t_mapa_00_village.jpg)<br><sub>Vila de Brasa</sub> | ![Cripta Sem Lua](public/assets/img/gallery/t_mapa_03_crypt.jpg)<br><sub>Cripta Sem Lua</sub> |
-| ![Deserto de Vidro](public/assets/img/gallery/t_mapa_07_desert.jpg)<br><sub>Deserto de Vidro</sub> | ![Abismo da Brasa](public/assets/img/gallery/t_mapa_09_abyss.jpg)<br><sub>Abismo da Brasa</sub> |
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="public/assets/img/gallery/t_mapa_00_village.jpg" alt="Vila de Brasa" width="100%"><br><sub>Vila de Brasa</sub></td>
+    <td align="center" width="50%"><img src="public/assets/img/gallery/t_mapa_03_crypt.jpg" alt="Cripta Sem Lua" width="100%"><br><sub>Cripta Sem Lua</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="public/assets/img/gallery/t_mapa_07_desert.jpg" alt="Deserto de Vidro" width="100%"><br><sub>Deserto de Vidro</sub></td>
+    <td align="center"><img src="public/assets/img/gallery/t_mapa_09_abyss.jpg" alt="Abismo da Brasa" width="100%"><br><sub>Abismo da Brasa</sub></td>
+  </tr>
+</table>
 
 Dez regiões: Vila de Brasa, Floresta Sombria, Campos Estrelados, Cripta Sem Lua, Castelo do Usurpador, Pântano
 Afogado, Minas Profundas, Deserto de Vidro, Picos Gelados e Abismo da Brasa.
